@@ -1,0 +1,36 @@
+*{
+    background-color: #E0F9FF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+h2,h2,p,b{
+    background-color: transparent;
+}
+header{
+    font-style: bold;
+    font-size: 1.5rem;
+    background-color: #1f293752;
+}
+
+.post{
+    background-color: #1f293752;
+    margin: 20px auto;
+    width: auto;
+    max-width: 800px;
+    height:auto;
+    font-size: 2rem;
+    border: .5rem outset #38BDF8;
+    border-radius: 1rem;
+    margin-bottom: 10px;
+    padding: 20px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+.post:hover{
+    opacity: 0.6;
+}
+
+footer{
+    font-size: 2.5rem;
+    background-color: #38BDF8;
+}
